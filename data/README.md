@@ -1,0 +1,1 @@
+Place your prepared CSV dataset here if you want to version it with the project. The app currently supports uploading a CSV from its sidebar. Do not commit large, private, or license-restricted datasets. See the root README for the expected columns and labels.

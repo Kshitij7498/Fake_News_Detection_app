@@ -1,0 +1,3 @@
+text,label
+"Paste a representative news article here with sufficient context",REAL
+"Paste a representative misleading or fabricated article here",FAKE

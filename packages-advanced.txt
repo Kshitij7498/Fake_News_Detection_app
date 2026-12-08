@@ -1,0 +1,9 @@
+# Optional research extensions; do not install all on Streamlit Cloud by default.
+nltk
+spacy
+xgboost
+matplotlib
+seaborn
+tensorflow
+torch
+transformers
